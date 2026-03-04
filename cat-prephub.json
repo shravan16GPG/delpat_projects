@@ -1,0 +1,52 @@
+{
+  "id": "cat-prephub",
+  "cardTitle": "CAT Prephub: An EdTech MVP for Competitive Test Prep",
+  "client": {
+    "name": "R&D Collaboration",
+    "publiclyUsable": true
+  },
+  "story": {
+    "problem": "Aspiring CAT students lacked an accessible platform with a large question bank and the engaging, competitive features (like leaderboards) needed to stay motivated.",
+    "impact": {
+      "risk": "Students using expensive or ineffective prep tools."
+    }
+  },
+  "execution": {
+    "coreMandate": "To build an MVP of an EdTech platform for CAT test preparation, focusing on question pooling, scoring, and leaderboards.",
+    "smartMoment": "The project strategy was rapid execution using Django to quickly build and validate the core features with the target student community, proving the concept without over-engineering.",
+    "features": [
+      "Dynamic question pooling and test generation system",
+      "Automated scoring and performance analysis",
+      "Competitive leaderboards to drive engagement"
+    ]
+  },
+  "outcome": {
+    "headlineMetric": {
+      "value": "1000+",
+      "label": "Beta Users Onboarded in First Semester",
+      "icon": "arrow-up"
+    },
+    "otherMetrics": [],
+    "qualitativeWins": [
+      "Provided a valuable and engaging tool for a passionate community of students.",
+      "Successfully validated the core features of the EdTech platform concept."
+    ],
+    "clientQuote": {
+      "text": "Delpat did exactly what we wanted, delivering the MVP in the exact tech stack we required for future development.",
+      "attribution": "R&D Collaboration Lead"
+    }
+  },
+  "meta": {
+    "persona": "Ankit",
+    "serviceTrack": "Product MVP",
+    "featured": false,
+    "links": {
+      "caseStudy": "/proof/cat-prephub"
+    }
+  },
+  "techStack": {
+    "platforms": ["Django"],
+    "frontend": ["HTML", "CSS", "JavaScript"],
+    "database": ["SQLite"]
+  }
+}
